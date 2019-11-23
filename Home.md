@@ -4,4 +4,6 @@ Here is a list of **types** of items that I tested myself.
 
 ### IMPORTANT: this list will **ONLY** contain items I personally tested.
 
-
+* [Ankle sustaining boots shoes for hiking](https://github.com/Marcus1571/Hiking/wiki/Ankle-sustaining-boots-shoes-for-hiking)
+* [Low shoes for hiking](https://github.com/Marcus1571/Hiking/wiki/Low-shoes-for-hiking)
+* 
